@@ -1,0 +1,365 @@
+{
+  "intro": "Le projet suscite une contestation citoyenne déjà structurée, mais aussi des attentes de reconversion. Les acteurs locaux cherchent des garanties sur les nuisances, l’emploi et le foncier. Les axes ci-dessous séparent faits, arguments et incertitudes.",
+  "griefs": [
+    {
+      "id": "cagny_grief_water",
+      "title": "💧 Eau : engagements et chiffres contradictoires",
+      "text": "SEPIA annonce un refroidissement par air et en circuit fermé. Deux chiffres divergent (800 et 8 000 m³ initiaux), et l’origine de l’eau de remplissage reste ambiguë. La consommation totale doit être établie par les études et autorisations.",
+      "evidence_ids": [
+        "evidence_cagny_water3",
+        "evidence_cagny_water4",
+        "evidence_cagny_water7",
+        "evidence_cagny_petition"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_4",
+        "source_cagny_7",
+        "source_cagny_petition"
+      ]
+    },
+    {
+      "id": "cagny_grief_electric",
+      "title": "⚡ Électricité et utilité du campus",
+      "text": "Le collectif redoute la pression sur le réseau et les ressources ; SEPIA présente 240 MW à terme et 175 MW IT. Raccordement annoncé mais pas convention vérifiée. Le débat sur la souveraineté et l’IA ne prouve pas une saturation locale.",
+      "evidence_ids": [
+        "evidence_cagny_power",
+        "evidence_cagny_grid",
+        "evidence_cagny_9",
+        "evidence_cagny_2",
+        "evidence_cagny_3"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_8",
+        "source_cagny_9",
+        "source_cagny_2"
+      ]
+    },
+    {
+      "id": "cagny_grief_noise",
+      "title": "🔊 Bruit, chaleur et santé",
+      "text": "Des habitants craignent nuisances continues, rejet thermique et risques sanitaires. Modélisations acoustiques en cours, promesses de réduction et valorisation de chaleur non réalisées ; pas d’effets observés du campus.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_4",
+        "evidence_cagny_5",
+        "evidence_cagny_noise",
+        "evidence_cagny_heat"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_4",
+        "source_cagny_5",
+        "source_cagny_8"
+      ]
+    },
+    {
+      "id": "cagny_grief_land",
+      "title": "🌾 Foncier, agriculture et environnement",
+      "text": "Réemploi d’un site déjà artificialisé présenté par le porteur ; terres agricoles annoncées conservées. Hypathie relève des enjeux environnementaux et de voisinage. Périmètres et impacts à confirmer, aucune artificialisation agricole réalisée établie.",
+      "evidence_ids": [
+        "evidence_cagny_land",
+        "evidence_cagny_8",
+        "evidence_cagny_hyp",
+        "evidence_cagny_petition"
+      ],
+      "source_ids": [
+        "source_cagny_hyp",
+        "source_cagny_8",
+        "source_cagny_petition"
+      ]
+    },
+    {
+      "id": "cagny_grief_property",
+      "title": "🏠 Valeur immobilière et cadre de vie",
+      "text": "Collectif et riverains redoutent une baisse de valeur de leurs biens ; aucune évaluation causale ou perte réalisée liée au centre non construit.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_5",
+        "evidence_cagny_9"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_5",
+        "source_cagny_9"
+      ]
+    },
+    {
+      "id": "cagny_grief_jobs",
+      "title": "💼 Emplois, fiscalité et retombées",
+      "text": "SEPIA annonce 200 emplois directs et indirects et 1 000 pendant le chantier. Les collectivités cherchent des garanties contractuelles, fiscalité et formation ; opposition militante conteste l’utilité sociale.",
+      "evidence_ids": [
+        "evidence_cagny_jobs",
+        "evidence_cagny_finance",
+        "evidence_cagny_governance",
+        "evidence_cagny_2"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_8",
+        "source_cagny_hyp",
+        "source_cagny_2"
+      ]
+    },
+    {
+      "id": "cagny_grief_dialogue",
+      "title": "🗣️ Concertation et confiance",
+      "text": "Réunion très suivie le 10 décembre, après des critiques de manque d’information. Pétition depuis le 1er octobre. Les élus demandent des garanties et du temps ; participation ne vaut ni acceptation générale ni avis réglementaire.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_5",
+        "evidence_cagny_9",
+        "evidence_cagny_petition",
+        "evidence_cagny_governance"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_5",
+        "source_cagny_9",
+        "source_cagny_petition",
+        "source_cagny_hyp"
+      ]
+    },
+    {
+      "id": "cagny_grief_ia",
+      "title": "🧭 Souveraineté et critique de l’IA",
+      "text": "Vieau défend la souveraineté numérique ; Déterville demande un débat sociétal. Des publications technocritiques contestent le modèle économique et les usages de l’IA ; elles ne représentent pas nécessairement les riverains.",
+      "evidence_ids": [
+        "evidence_cagny_2",
+        "evidence_cagny_3",
+        "evidence_cagny_4",
+        "evidence_cagny_11"
+      ],
+      "source_ids": [
+        "source_cagny_2",
+        "source_cagny_3",
+        "source_cagny_4",
+        "source_cagny_11"
+      ]
+    },
+    {
+      "id": "cagny_grief_damage",
+      "title": "⚠️ Dégradations et débat public",
+      "text": "Des dégradations hostiles sont rapportées le 10 décembre, condamnées par la municipalité. Aucun auteur ni lien entre le collectif, la pétition et les faits n’est établi.",
+      "evidence_ids": [
+        "evidence_cagny_6",
+        "evidence_cagny_trognon_dec"
+      ],
+      "source_ids": [
+        "source_cagny_6",
+        "source_cagny_trognon_dec"
+      ]
+    }
+  ],
+  "vigilance": [
+    {
+      "id": "cagny_vigilance_permits",
+      "title": "Autorisations et procédures",
+      "text": "Vérifier dépôt effectif, dossier ICPE, permis, procédure environnementale et consultations. Le label France 2030 et la réunion ne remplacent aucun acte.",
+      "evidence_ids": [
+        "evidence_cagny_calendar",
+        "evidence_cagny_state",
+        "evidence_cagny_agenda"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_state",
+        "source_cagny_agenda"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_contract",
+      "title": "Raccordement électrique",
+      "text": "Vérifier capacité réservée, phasage, statut de l’ancienne ligne et modalités financières ; annonces de SEPIA non corroborées par RTE.",
+      "evidence_ids": [
+        "evidence_cagny_grid",
+        "evidence_cagny_power"
+      ],
+      "source_ids": [
+        "source_cagny_8",
+        "source_cagny_3"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_water",
+      "title": "Bilan hydrique",
+      "text": "Clarifier 800/8 000 m³, remplissage, renouvellement, eau potable, nappes, usages sanitaires et annuel complet.",
+      "evidence_ids": [
+        "evidence_cagny_water3",
+        "evidence_cagny_water4",
+        "evidence_cagny_water7"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_4",
+        "source_cagny_7"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_noise",
+      "title": "Acoustique et santé",
+      "text": "Rechercher études acoustiques, points de mesure, émissions du refroidissement et groupes de secours ; aucune nuisance opérationnelle constatée.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_4",
+        "evidence_cagny_noise"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_4"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_land",
+      "title": "Acquisition et périmètre",
+      "text": "Promesse de vente de septembre ; ICI annonce acquisition, Ouest-France annonce achat début 2027. Acte définitif non consulté. Distinguer 7, 23, 33, 65 et environ 80 ha.",
+      "evidence_ids": [
+        "evidence_cagny_land",
+        "evidence_cagny_7",
+        "evidence_cagny_8",
+        "evidence_cagny_12"
+      ],
+      "source_ids": [
+        "source_cagny_hyp",
+        "source_cagny_7",
+        "source_cagny_8",
+        "source_cagny_12"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_agri",
+      "title": "Agriculture et biodiversité",
+      "text": "Vérifier maintien des surfaces agricoles, zones naturelles, état des sols et mesures de remise en état. Ne pas déduire d’impact avéré.",
+      "evidence_ids": [
+        "evidence_cagny_hyp",
+        "evidence_cagny_8",
+        "evidence_cagny_petition"
+      ],
+      "source_ids": [
+        "source_cagny_hyp",
+        "source_cagny_8",
+        "source_cagny_petition"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_heat",
+      "title": "Récupération de chaleur",
+      "text": "Chercher débouchés identifiés, puissance thermique et convention avec opérateur ; annonces non contractualisées.",
+      "evidence_ids": [
+        "evidence_cagny_heat"
+      ],
+      "source_ids": [
+        "source_cagny_8"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_jobs",
+      "title": "Emplois et retombées fiscales",
+      "text": "Distinguer emplois directs/indirects et chantier, formation, retombées fiscales et dépenses publiques induites ; vérifier engagements contraignants.",
+      "evidence_ids": [
+        "evidence_cagny_jobs",
+        "evidence_cagny_finance",
+        "evidence_cagny_governance"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_8",
+        "source_cagny_hyp"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_capex",
+      "title": "Investissement et capital",
+      "text": "Clarifier périmètre de 1–2 Md€ hors IT versus 1 Md€ par bâtiment et évolution capitalistique évoquée par Vieau. Aucun client final confirmé.",
+      "evidence_ids": [
+        "evidence_cagny_finance",
+        "evidence_cagny_hyp",
+        "evidence_cagny_3",
+        "evidence_cagny_10"
+      ],
+      "source_ids": [
+        "source_cagny_8",
+        "source_cagny_hyp",
+        "source_cagny_3",
+        "source_cagny_10"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_neg",
+      "title": "Convention territoriale",
+      "text": "Suivre mission Hypathie, garanties et gouvernance ; le vote d’assistance ne vaut pas vote sur l’implantation ni convention signée.",
+      "evidence_ids": [
+        "evidence_cagny_delib",
+        "evidence_cagny_governance"
+      ],
+      "source_ids": [
+        "source_cagny_delib",
+        "source_cagny_hyp"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_pet",
+      "title": "Pétition et mobilisation",
+      "text": "Compteur dynamique, non représentatif ; suivre les expressions publiques sans confondre les membres du collectif et les auteurs de dégradations.",
+      "evidence_ids": [
+        "evidence_cagny_petition",
+        "evidence_cagny_5",
+        "evidence_cagny_6"
+      ],
+      "source_ids": [
+        "source_cagny_petition",
+        "source_cagny_5",
+        "source_cagny_6"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_calendar",
+      "title": "Calendrier",
+      "text": "Dépôt prévu T1 2027, chantier été 2027, première phase fin 2028, 240 MW fin 2030/début 2031 : objectifs évolutifs.",
+      "evidence_ids": [
+        "evidence_cagny_calendar",
+        "evidence_cagny_grid",
+        "evidence_cagny_4"
+      ],
+      "source_ids": [
+        "source_cagny_3",
+        "source_cagny_8",
+        "source_cagny_4"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_media",
+      "title": "Qualification des reprises",
+      "text": "Info Libertaire republie automatiquement ; Trognon est une source militante ; DCmag reprend la presse régionale. Ne pas traiter les reprises comme confirmations indépendantes, ni attribuer leurs positions aux riverains.",
+      "evidence_ids": [
+        "evidence_cagny_2",
+        "evidence_cagny_11",
+        "evidence_cagny_12",
+        "evidence_cagny_trognon_dec"
+      ],
+      "source_ids": [
+        "source_cagny_2",
+        "source_cagny_11",
+        "source_cagny_12",
+        "source_cagny_trognon_dec"
+      ]
+    },
+    {
+      "id": "cagny_vigilance_legal",
+      "title": "Contentieux",
+      "text": "Le contentieux de préemption de 2024 est distinct du projet ; aucun recours contre un permis de data center identifié dans le corpus.",
+      "evidence_ids": [
+        "evidence_cagny_cle",
+        "evidence_cagny_hyp",
+        "evidence_cagny_10"
+      ],
+      "source_ids": [
+        "source_cagny_cle",
+        "source_cagny_hyp",
+        "source_cagny_10"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-14"
+}

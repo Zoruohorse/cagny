@@ -1,0 +1,368 @@
+{
+  "project_status": "Au 14 décembre 2026 : projet annoncé, négociations territoriales, réunion d’information du 10 décembre tenue, opposition citoyenne documentée. Dépôt d’autorisations projeté au T1 2027 ; aucun permis délivré ou chantier du centre confirmé. Les chiffres d’eau et foncier restent divergents.",
+  "project_summary": "Campus Symbiose Data Park porté par SEPIA Infrastructure ; reconversion de friche et promesse de souveraineté numérique confrontées aux préoccupations d’eau, réseau, bruit, agriculture, fiscalité et immobilier.",
+  "fact_sheet": [
+    {
+      "id": "cagny_fact_power",
+      "label": "Puissance de raccordement",
+      "value": "240 MW à terme",
+      "qualifier": "120 MW en 2028 selon le résumé Ouest-France ; pas de convention de raccordement consultée.",
+      "evidence_ids": [
+        "evidence_cagny_power",
+        "evidence_cagny_grid"
+      ]
+    },
+    {
+      "id": "cagny_fact_it",
+      "label": "Puissance IT",
+      "value": "175 MW IT annoncés",
+      "qualifier": "Distincte de la puissance totale de raccordement. Consommation d’exploitation estimée par SEPIA à 150–200 MW dans un autre entretien.",
+      "evidence_ids": [
+        "evidence_cagny_power",
+        "evidence_cagny_grid"
+      ]
+    },
+    {
+      "id": "cagny_fact_area",
+      "label": "Périmètres fonciers",
+      "value": "33 ha historiques / 23 ha industriels / 7 ha data center",
+      "qualifier": "9 ha d’espaces verts et 3 ha de campus annoncés. Près de 40 ha agricoles dans Hypathie ; près de 80 ha au total selon Ouest-France ; 65 ha dans DCmag. Ne pas additionner des périmètres différents.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_8",
+        "evidence_cagny_12",
+        "evidence_cagny_land"
+      ]
+    },
+    {
+      "id": "cagny_fact_water",
+      "label": "Refroidissement et eau",
+      "value": "800 ou 8 000 m³ initiaux ; 10 m³/an annoncés",
+      "qualifier": "Écart entre France 3 et L’Agriculteur Normand ; ce dernier indique aussi un renouvellement tous les 7–10 ans. Pas bilan annuel complet. Promesse sans eau de nappe/potable pour refroidissement à préciser.",
+      "evidence_ids": [
+        "evidence_cagny_water3",
+        "evidence_cagny_water4",
+        "evidence_cagny_water7"
+      ]
+    },
+    {
+      "id": "cagny_fact_noise",
+      "label": "Bruit et trafic",
+      "value": "40 dB promis ; moins de 5 camions/jour annoncés",
+      "qualifier": "Point de mesure acoustique non précisé ; modélisations en cours. Trafic annoncé en exploitation, non phase chantier.",
+      "evidence_ids": [
+        "evidence_cagny_4",
+        "evidence_cagny_noise"
+      ]
+    },
+    {
+      "id": "cagny_fact_jobs",
+      "label": "Emplois annoncés",
+      "value": "200 directs et indirects / 1 000 chantier",
+      "qualifier": "Objectifs du porteur, pas engagements fermes ni embauches constatées.",
+      "evidence_ids": [
+        "evidence_cagny_jobs"
+      ]
+    },
+    {
+      "id": "cagny_fact_investment",
+      "label": "Investissement annoncé",
+      "value": "1–2 Md€ hors IT",
+      "qualifier": "Résumé Ouest-France ; France 3 évoque 1 Md€, Hypathie environ 1 Md€ par bâtiment selon SEPIA. Périmètres différents, pas budget final.",
+      "evidence_ids": [
+        "evidence_cagny_finance",
+        "evidence_cagny_4",
+        "evidence_cagny_hyp"
+      ]
+    },
+    {
+      "id": "cagny_fact_public",
+      "label": "Assistance publique à la négociation",
+      "value": "33 000 € HT (39 600 € TTC)",
+      "qualifier": "Vote du bureau le 29 septembre ; dépense de conseil distincte d’une subvention au data center.",
+      "evidence_ids": [
+        "evidence_cagny_delib"
+      ]
+    },
+    {
+      "id": "cagny_fact_heat",
+      "label": "Chaleur fatale",
+      "value": "Bureaux, serres, réseau Caen la mer envisagés",
+      "qualifier": "Aucun volume de chaleur, convention de fourniture ni raccordement au réseau de chaleur établi.",
+      "evidence_ids": [
+        "evidence_cagny_heat",
+        "evidence_cagny_3"
+      ]
+    },
+    {
+      "id": "cagny_fact_pet",
+      "label": "Pétition",
+      "value": "979 signatures affichées",
+      "qualifier": "Page consultée le 14 décembre, compteur évolutif ; pas nombre de résidents ni sondage.",
+      "evidence_ids": [
+        "evidence_cagny_petition"
+      ]
+    },
+    {
+      "id": "cagny_fact_meeting",
+      "label": "Participation à la réunion",
+      "value": "230 à environ 250 personnes",
+      "qualifier": "Estimations de L’Agriculteur Normand et ICI, pas liste exhaustive ni vote.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_5"
+      ]
+    },
+    {
+      "id": "cagny_fact_status",
+      "label": "État administratif au 14 décembre",
+      "value": "Projet en développement",
+      "qualifier": "Autorisation T1 2027 visée ; aucun permis délivré, enquête publique réglementaire ouverte ou chantier de centre de données confirmé.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_10",
+        "evidence_cagny_calendar",
+        "evidence_cagny_delib"
+      ]
+    },
+    {
+      "id": "cagny_fact_client",
+      "label": "Client final / exploitant IT",
+      "value": "Non identifié",
+      "qualifier": "Les noms cités sous forme de questions par ICI ne constituent pas des candidats confirmés.",
+      "evidence_ids": [
+        "evidence_cagny_10"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "cagny_milestone_close",
+      "date": "2020-01-01",
+      "period_precision": "year",
+      "status": "documented",
+      "title": "Fermeture de la sucrerie",
+      "details": "Fin de l’activité sucrière en 2020 ; contexte historique, pas lancement du data center.",
+      "evidence_ids": [
+        "evidence_cagny_11",
+        "evidence_cagny_12",
+        "evidence_cagny_hyp"
+      ]
+    },
+    {
+      "id": "cagny_milestone_preempt",
+      "date": "2022-01-01",
+      "period_precision": "year",
+      "status": "documented",
+      "title": "Tentative de préemption foncière",
+      "details": "Procédure engagée pour la collectivité selon Hypathie, antérieure au projet actuel.",
+      "evidence_ids": [
+        "evidence_cagny_hyp",
+        "evidence_cagny_cle"
+      ]
+    },
+    {
+      "id": "cagny_milestone_label",
+      "date": "2024-01-01",
+      "period_precision": "year",
+      "status": "documented",
+      "title": "Labellisation France 2030",
+      "details": "Friche sélectionnée parmi les sites clés en main ; n’autorise pas le futur campus.",
+      "evidence_ids": [
+        "evidence_cagny_11",
+        "evidence_cagny_state"
+      ]
+    },
+    {
+      "id": "cagny_milestone_annul",
+      "date": "2024-10-04",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Annulation de la préemption rapportée",
+      "details": "Date rapportée par La Clé publique ; jugement original non consulté.",
+      "evidence_ids": [
+        "evidence_cagny_cle",
+        "evidence_cagny_hyp"
+      ]
+    },
+    {
+      "id": "cagny_milestone_promise",
+      "date": "2026-09-01",
+      "period_precision": "month",
+      "status": "documented",
+      "title": "Promesse de vente rapportée",
+      "details": "Hypathie indique une promesse signée en septembre. La vente définitive n’est pas établie.",
+      "evidence_ids": [
+        "evidence_cagny_land"
+      ]
+    },
+    {
+      "id": "cagny_milestone_hyp",
+      "date": "2026-09-29",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Mission Hypathie votée à l’unanimité",
+      "details": "33 000 € HT ; 10 votants. Mandat de négociation et de sécurisation, pas autorisation du data center.",
+      "evidence_ids": [
+        "evidence_cagny_delib"
+      ]
+    },
+    {
+      "id": "cagny_milestone_hypdoc",
+      "date": "2026-09-30",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Proposition de mission révisée",
+      "details": "Nom Symbiose Data Park, enjeux de foncier, raccordement, négociation et gouvernance.",
+      "evidence_ids": [
+        "evidence_cagny_hyp",
+        "evidence_cagny_governance"
+      ]
+    },
+    {
+      "id": "cagny_milestone_petition",
+      "date": "2026-10-01",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Lancement de la pétition",
+      "details": "Refus explicite du projet et demandes d’information, d’arrêt et de gel des adaptations d’urbanisme.",
+      "evidence_ids": [
+        "evidence_cagny_petition"
+      ]
+    },
+    {
+      "id": "cagny_milestone_ici",
+      "date": "2026-10-22",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Projet présenté dans la presse locale",
+      "details": "Campus hybride ; pas de permis déposé à cette date selon ICI, client final inconnu.",
+      "evidence_ids": [
+        "evidence_cagny_10"
+      ]
+    },
+    {
+      "id": "cagny_milestone_pub",
+      "date": "2026-10-27",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Publication de la délibération et de son annexe",
+      "details": "Pièces officielles rendues publiques.",
+      "evidence_ids": [
+        "evidence_cagny_delib",
+        "evidence_cagny_hyp"
+      ]
+    },
+    {
+      "id": "cagny_milestone_ann",
+      "date": "2026-11-17",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Annonce municipale de la réunion",
+      "details": "Réunion d’information du 10 décembre, distincte d’une enquête publique.",
+      "evidence_ids": [
+        "evidence_cagny_mairie",
+        "evidence_cagny_agenda"
+      ]
+    },
+    {
+      "id": "cagny_milestone_opp",
+      "date": "2026-11-20",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Mobilisation locale documentée",
+      "details": "France 3 décrit un collectif opposé et des avis contrastés de riverains.",
+      "evidence_ids": [
+        "evidence_cagny_9"
+      ]
+    },
+    {
+      "id": "cagny_milestone_tags",
+      "date": "2026-12-10",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Dégradations et condamnation municipale",
+      "details": "Dégradations hostiles au projet rapportées, auteurs non identifiés. Ne pas les imputer au collectif.",
+      "evidence_ids": [
+        "evidence_cagny_6"
+      ]
+    },
+    {
+      "id": "cagny_milestone_meeting",
+      "date": "2026-12-10",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Première réunion publique d’information",
+      "details": "230 personnes au moins selon L’Agriculteur Normand, environ 250 selon ICI ; présentation des caractéristiques, questions de riverains et débats.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_4",
+        "evidence_cagny_5",
+        "evidence_cagny_agenda"
+      ]
+    },
+    {
+      "id": "cagny_milestone_land",
+      "date": "2027-01-01",
+      "period_precision": "quarter",
+      "status": "forecast",
+      "title": "Acquisition foncière annoncée début 2027",
+      "details": "Fin janvier / début février selon résumé Ouest-France ; ICI dit déjà acquis. Acte de vente non consulté.",
+      "evidence_ids": [
+        "evidence_cagny_8",
+        "evidence_cagny_land"
+      ]
+    },
+    {
+      "id": "cagny_milestone_permit",
+      "date": "2027-01-01",
+      "period_precision": "quarter",
+      "status": "forecast",
+      "title": "Dépôt des demandes d’autorisations visé",
+      "details": "T1 2027 selon présentation du 10 décembre ; aucun dépôt effectif confirmé.",
+      "evidence_ids": [
+        "evidence_cagny_calendar"
+      ]
+    },
+    {
+      "id": "cagny_milestone_construction",
+      "date": "2027-07-01",
+      "period_precision": "year",
+      "status": "forecast",
+      "title": "Début de travaux envisagé à l’été 2027",
+      "details": "Conditionné aux autorisations et autres étapes, pas travaux engagés.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_5"
+      ]
+    },
+    {
+      "id": "cagny_milestone_phase1",
+      "date": "2028-01-01",
+      "period_precision": "year",
+      "status": "forecast",
+      "title": "Première phase fin 2028 envisagée",
+      "details": "120 MW annoncés en 2028, premier bâtiment potentiellement opérationnel fin 2028.",
+      "evidence_ids": [
+        "evidence_cagny_5",
+        "evidence_cagny_grid",
+        "evidence_cagny_calendar"
+      ]
+    },
+    {
+      "id": "cagny_milestone_phase2",
+      "date": "2030-01-01",
+      "period_precision": "year",
+      "status": "forecast",
+      "title": "240 MW à terme, fin 2030 / début 2031",
+      "details": "Raccordement complet et mise en service globale annoncés selon différentes sources ; calendrier non ferme.",
+      "evidence_ids": [
+        "evidence_cagny_3",
+        "evidence_cagny_4",
+        "evidence_cagny_grid"
+      ]
+    }
+  ],
+  "methodology": "Premières apparitions datées dans le corpus, pas historique exhaustif des opinions. Les faits documentés et prévisions sont distincts. Les médias et agrégats sont exclus du graphique ; les acteurs contextuels peuvent être affichés séparément. Chaque affirmation et relation est liée à une URL.",
+  "last_updated": "2026-12-14"
+}

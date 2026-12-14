@@ -1,0 +1,204 @@
+{
+  "categories": {
+    "all": {
+      "label": "Tous les acteurs",
+      "color": "#64748b"
+    },
+    "project": {
+      "label": "Projet central",
+      "color": "#0f172a"
+    },
+    "opposants": {
+      "label": "Opposants et riverains critiques",
+      "color": "#ef4444"
+    },
+    "elus-opp": {
+      "label": "Élus critiques",
+      "color": "#8b5cf6"
+    },
+    "elus-fav": {
+      "label": "Élus et collectivités prudents ou favorables",
+      "color": "#2563eb"
+    },
+    "orgs": {
+      "label": "Organisations et collectifs",
+      "color": "#10b981"
+    },
+    "porteurs": {
+      "label": "Porteurs et économie",
+      "color": "#312e81"
+    },
+    "medias": {
+      "label": "Médias et publications",
+      "color": "#64748b"
+    },
+    "experts": {
+      "label": "Experts et débat public",
+      "color": "#8b5cf6"
+    }
+  },
+  "stances": {
+    "all": {
+      "label": "Toutes les positions",
+      "color": "#64748b"
+    },
+    "opposed": {
+      "label": "Opposé ou critique",
+      "color": "#ef4444"
+    },
+    "favorable": {
+      "label": "Favorable ou soutien",
+      "color": "#22c55e"
+    },
+    "neutral": {
+      "label": "Prudent ou nuancé",
+      "color": "#f59e0b"
+    },
+    "unknown": {
+      "label": "Position non établie",
+      "color": "#64748b"
+    }
+  },
+  "certainty_levels": {
+    "high": {
+      "label": "Haute"
+    },
+    "medium": {
+      "label": "Moyenne"
+    },
+    "low": {
+      "label": "Faible"
+    },
+    "unqualified": {
+      "label": "Non qualifiée"
+    }
+  },
+  "relation_types": {
+    "Maître d'ouvrage": {
+      "label": "Maître d'ouvrage",
+      "directed": false
+    },
+    "Opposé": {
+      "label": "Opposé",
+      "directed": false
+    },
+    "Porte-parole": {
+      "label": "Porte-parole",
+      "directed": false
+    },
+    "Membre": {
+      "label": "Membre",
+      "directed": false
+    },
+    "Opposée": {
+      "label": "Opposée",
+      "directed": false
+    },
+    "Soutien": {
+      "label": "Soutien",
+      "directed": false
+    },
+    "Critique nuancé": {
+      "label": "Critique nuancé",
+      "directed": false
+    },
+    "position / rattachement au dossier": {
+      "label": "position / rattachement au dossier",
+      "directed": false
+    },
+    "rattachement / proximité": {
+      "label": "rattachement / proximité",
+      "directed": false
+    },
+    "coalition / appui": {
+      "label": "coalition / appui",
+      "directed": false
+    },
+    "écosystème agricole": {
+      "label": "écosystème agricole",
+      "directed": false
+    },
+    "écosystème biodiversité": {
+      "label": "écosystème biodiversité",
+      "directed": false
+    },
+    "besoins industriels / raccordement": {
+      "label": "besoins industriels / raccordement",
+      "directed": false
+    },
+    "controverse / procédure": {
+      "label": "controverse / procédure",
+      "directed": false
+    },
+    "source / couverture": {
+      "label": "source / couverture",
+      "directed": false
+    }
+  },
+  "timeline": {
+    "grouping": "month",
+    "event_type": "first_documented_appearance",
+    "default_mode": "cumulative",
+    "default_scope": "direct",
+    "fallback_category": "institutions",
+    "excluded_actor_categories": [
+      "project",
+      "medias"
+    ],
+    "categories": [
+      {
+        "id": "elus",
+        "label": "Élus et responsables",
+        "color": "#9379bc"
+      },
+      {
+        "id": "associations",
+        "label": "Associations et riverains",
+        "color": "#dc9067"
+      },
+      {
+        "id": "entreprises",
+        "label": "Entreprises et filières",
+        "color": "#12978e"
+      },
+      {
+        "id": "institutions",
+        "label": "Institutions et services",
+        "color": "#3577a8"
+      },
+      {
+        "id": "experts",
+        "label": "Experts et enquête",
+        "color": "#7b9e71"
+      },
+      {
+        "id": "medias",
+        "label": "Médias (hors graphique)",
+        "color": "#94a3b8"
+      }
+    ],
+    "stances": [
+      {
+        "id": "opposed",
+        "label": "Opposé ou critique",
+        "color": "#ef4444"
+      },
+      {
+        "id": "favorable",
+        "label": "Favorable ou soutien",
+        "color": "#22c55e"
+      },
+      {
+        "id": "neutral",
+        "label": "Prudent ou nuancé",
+        "color": "#f59e0b"
+      },
+      {
+        "id": "unknown",
+        "label": "Position non établie",
+        "color": "#64748b"
+      }
+    ],
+    "methodology": "Première occurrence documentaire qualifiée. Les composites et médias sont exclus du comptage ; la position est celle de la fiche actuelle, pas une série historique des opinions."
+  }
+}

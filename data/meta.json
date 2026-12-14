@@ -1,0 +1,12 @@
+{
+  "id": "project_cagny",
+  "network_center_id": "project_cagny",
+  "title": "Cartographie interactive — Cagny",
+  "subtitle": "Symbiose Data Park : projet de campus technologique hybride sur l’ancienne sucrerie Saint-Louis, jusqu’à 240 MW électriques annoncés.",
+  "last_updated": "2026-12-14",
+  "cutoff_date": "2026-12-14",
+  "source_workbook_last": "Création cartographie Cagny.xlsx",
+  "source_workbook_sha256": "56d8a72680caea5b5c95f217b3e9a254ee9671700107f50089829eabf6ffa5bf",
+  "data_notice": "Référentiel initial au 14 décembre 2026 : 11 ressources du classeur et 9 références complémentaires. Les dates de collecte ne sont pas des dates de publication. Les engagements du porteur, faits établis et craintes sont séparés ; auteurs de dégradations non identifiés. Aucun permis ou chantier du data center confirmé par les pièces consultées.",
+  "template": "Zoruohorse/cartographies_Fos@5dc8484f0ce40d782e61d230ad4ca42ac8566f68"
+}

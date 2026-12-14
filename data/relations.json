@@ -1,0 +1,876 @@
+[
+  {
+    "id": "relation_cagny_project_sepia",
+    "source_id": "actor_cagny_sepia",
+    "target_id": "project_cagny",
+    "type": "Maître d'ouvrage",
+    "summary": "Développe le campus Symbiose Data Park. Défend reconversion de friche, souveraineté et emplois. Phase 1 fin 2028 envisagée ; client final et autorisations non confirmés.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_11",
+      "evidence_cagny_delib",
+      "evidence_cagny_3",
+      "evidence_cagny_7",
+      "evidence_cagny_8"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_vieau",
+    "source_id": "actor_cagny_vieau",
+    "target_id": "project_cagny",
+    "type": "Soutien",
+    "summary": "Fondateur et directeur général de SEPIA selon le registre ; défend le campus, la souveraineté et la sobriété hydrique. Les annonces restent conditionnelles.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3",
+      "evidence_cagny_4",
+      "evidence_cagny_7",
+      "evidence_cagny_8",
+      "evidence_cagny_registry"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_chazelas",
+    "source_id": "actor_cagny_chazelas",
+    "target_id": "project_cagny",
+    "type": "Soutien",
+    "summary": "Chef de projet SEPIA ; expose le dimensionnement, l’eau et le calendrier. Souligne que l’entreprise n’a pas encore de droit acquis et que le projet évolue.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3",
+      "evidence_cagny_power",
+      "evidence_cagny_water3",
+      "evidence_cagny_calendar"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_gomez",
+    "source_id": "actor_cagny_gomez",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Concepteur cité à la réunion, décrit le refroidissement à condensation par air. Aucun avis autonome sur le projet établi.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_4"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_boniface",
+    "source_id": "actor_cagny_boniface",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Président de SEPIA à partir du 9 octobre 2026 selon registre indexé ; aucune expression personnelle propre à Cagny retrouvée.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_registry"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_brownfields",
+    "source_id": "actor_cagny_brownfields",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Opérateur immobilier cité en négociation foncière avec Südzucker dans les articles antérieurs. Aucun acte final ni rôle juridique précis dans la vente confirmé.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_11",
+      "evidence_cagny_12"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_sudzucker",
+    "source_id": "actor_cagny_sudzucker",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Groupe propriétaire de Saint-Louis Sucre dans le corpus ; négociations de cession rapportées, aucun soutien ou acte final de vente déduit.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_11",
+      "evidence_cagny_12",
+      "evidence_cagny_hyp"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_saintlouis",
+    "source_id": "actor_cagny_saintlouis",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Ancien exploitant de la sucrerie fermée en 2020 ; reconversion et cession de l’emprise distinctes du futur exploitant numérique.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_11",
+      "evidence_cagny_12",
+      "evidence_cagny_hyp"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_rte",
+    "source_id": "actor_cagny_rte",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Gestionnaire du réseau concerné par le raccordement. Phasage et participation de 30 % à la première connexion annoncés par SEPIA selon Ouest-France ; aucune convention, capacité réservée ou position de RTE sur le campus établie.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3",
+      "evidence_cagny_grid",
+      "evidence_cagny_hyp"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_state",
+    "source_id": "actor_cagny_state",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Labellisation de la friche en 2024 dans le dispositif des sites clés en main. Hypathie rapporte un accompagnement accéléré ; cela ne vaut ni permis ni soutien à toutes les caractéristiques du campus.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_state",
+      "evidence_cagny_hyp"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_val",
+    "source_id": "actor_cagny_val",
+    "target_id": "project_cagny",
+    "type": "Critique nuancé",
+    "summary": "Le bureau vote à l’unanimité une mission Hypathie le 29 septembre (33 000 € HT) pour sécuriser et négocier l’implantation ; recherche des garanties et coorganise la réunion. Pas approbation définitive du projet.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib",
+      "evidence_cagny_hyp",
+      "evidence_cagny_governance",
+      "evidence_cagny_agenda",
+      "evidence_cagny_5"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_pesquerel",
+    "source_id": "actor_cagny_pesquerel",
+    "target_id": "project_cagny",
+    "type": "Critique nuancé",
+    "summary": "Président de Val ès dunes, rassure sur la reconversion et les nuisances tout en demandant des garanties. Préside le vote Hypathie et rappelle que le projet dépend de sa légalité.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib",
+      "evidence_cagny_9",
+      "evidence_cagny_3",
+      "evidence_cagny_5"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_cagny",
+    "source_id": "actor_cagny_cagny",
+    "target_id": "project_cagny",
+    "type": "Critique nuancé",
+    "summary": "Participe aux négociations et à la réunion d’information ; condamne les dégradations mais reconnaît le droit au débat. Aucun vote définitif d’approbation du campus établi.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp",
+      "evidence_cagny_agenda",
+      "evidence_cagny_mairie",
+      "evidence_cagny_6"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_lecoeur",
+    "source_id": "actor_cagny_lecoeur",
+    "target_id": "project_cagny",
+    "type": "Critique nuancé",
+    "summary": "Maire de Cagny ; ouvre la réunion du 10 décembre, reconnaît attentes et inquiétudes, condamne les dégradations tout en défendant le débat.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp",
+      "evidence_cagny_3",
+      "evidence_cagny_6"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_frenouville",
+    "source_id": "actor_cagny_frenouville",
+    "target_id": "project_cagny",
+    "type": "Critique nuancé",
+    "summary": "Associée à la démarche de négociation et à l’invitation à la réunion. Position municipale définitive non établie ; certains habitants expriment des inquiétudes.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib",
+      "evidence_cagny_agenda",
+      "evidence_cagny_5"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_porquet",
+    "source_id": "actor_cagny_porquet",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Maire de Frénouville, destinataire de la proposition Hypathie ; aucun propos individuel sur le campus identifié.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_piard",
+    "source_id": "actor_cagny_piard",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Vice-président développement et attractivité territoriale de Val ès dunes, destinataire de la proposition Hypathie ; vote du bureau sur la mission, pas prise de position personnelle sur le permis.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib",
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_bellengreville",
+    "source_id": "actor_cagny_bellengreville",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Citée dans le résumé Ouest-France pour des terres agricoles et le phasage électrique envisagé. Pas décision ni expression municipale propre établie.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_8"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_caenlamer",
+    "source_id": "actor_cagny_caenlamer",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Réseau de chaleur cité comme débouché éventuel par le porteur. Aucun engagement de la collectivité ni accord de fourniture établi.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_heat"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_hypathie",
+    "source_id": "actor_cagny_hypathie",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Cabinet mandaté pour la phase stratégique de négociation : analyse risques/opportunités et garanties. Le mandat de 33 000 € HT ne constitue pas un soutien au projet.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib",
+      "evidence_cagny_hyp"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_gricourt",
+    "source_id": "actor_cagny_gricourt",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Présidente d’Hypathie et auteure de la proposition révisée ; rôle de conseil aux collectivités.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_cordellier",
+    "source_id": "actor_cagny_cordellier",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Intervenant associé DV.CO Conseil dans la proposition Hypathie ; aucun avis personnel sur le projet.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_lechartier",
+    "source_id": "actor_cagny_lechartier",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Intervenant associé Goodwill & Associés dans la proposition Hypathie ; aucun avis personnel sur le projet.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_dimosia",
+    "source_id": "actor_cagny_dimosia",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Groupe de communication publique auquel est rattachée l’animatrice de la réunion du 10 décembre, selon L’Agriculteur Normand ; pas de position autonome.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_arrivet",
+    "source_id": "actor_cagny_arrivet",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Animatrice de la réunion publique du 10 décembre, experte en communication publique au sein de Dimosia ; rôle d’animation, pas position.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_deterville",
+    "source_id": "actor_cagny_deterville",
+    "target_id": "project_cagny",
+    "type": "Critique nuancé",
+    "summary": "Conseiller régional, souligne le caractère sociétal de la question et critique une présentation ne mettant en avant que les avantages. Aucun appel explicite à abandonner le projet dans ce passage.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_collectif",
+    "source_id": "actor_cagny_collectif",
+    "target_id": "project_cagny",
+    "type": "Opposé",
+    "summary": "Collectif local constitué avant le 20 novembre selon France 3 ; contestation des nuisances, de la consommation, de l’immobilier et de l’information. Aucun statut juridique, liste de membres ou lien avec les dégradations établi.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_9",
+      "evidence_cagny_5",
+      "evidence_cagny_6"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_laisney",
+    "source_id": "actor_cagny_laisney",
+    "target_id": "project_cagny",
+    "type": "Opposé",
+    "summary": "Membre du collectif cité publiquement par France 3 ; critique le manque d’information et redoute les effets sur santé, bruit, eau et valeur des biens. Pas de dommage déjà constaté.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_9"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_petition",
+    "source_id": "actor_cagny_petition",
+    "target_id": "project_cagny",
+    "type": "Opposé",
+    "summary": "Pétition lancée le 1er octobre, demande l’arrêt du projet et le gel des adaptations d’urbanisme ; 979 signatures affichées à la consultation, chiffre dynamique. Ce support n’est pas une personne ni un sondage.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_petition",
+      "evidence_cagny_5"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_ines",
+    "source_id": "actor_cagny_ines",
+    "target_id": "project_cagny",
+    "type": "Opposé",
+    "summary": "Citée par ICI à la réunion du 10 décembre ; la pétition publique lancée le 1er octobre exprime un refus explicite. Critique l’incertitude et la dévalorisation anticipée. Identité limitée au prénom cité dans la presse.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_petition",
+      "evidence_cagny_5"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_marthe",
+    "source_id": "actor_cagny_marthe",
+    "target_id": "project_cagny",
+    "type": "Critique nuancé",
+    "summary": "Riveraine citée par son prénom lors de la réunion ; demande de la transparence et exprime de l’inquiétude. Pas de refus explicite établi.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_4"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_rodrigue",
+    "source_id": "actor_cagny_rodrigue",
+    "target_id": "project_cagny",
+    "type": "Critique nuancé",
+    "summary": "Riverain cité par son prénom, évoque bruit/pollution tout en reconnaissant des retombées d’emploi possibles. Opinion mitigée.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_9"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_trognon",
+    "source_id": "actor_cagny_trognon",
+    "target_id": "project_cagny",
+    "type": "Opposé",
+    "summary": "Publie une critique du projet en septembre puis relaie la contestation en décembre. Publication militante, pas acteur opérationnel ou membre du collectif établi.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_11",
+      "evidence_cagny_trognon_dec"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_infolib",
+    "source_id": "actor_cagny_infolib",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Relais automatique d’un texte explicitement hostile au campus et à l’IA ; auteur non identifié dans le corpus et aucune affiliation locale prouvée. La position éditoriale propre du relais n’est pas déduite.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_2"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_epfn",
+    "source_id": "actor_cagny_epfn",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Préemption engagée pour Val ès dunes en 2022 et annulée en 2024 selon La Clé publique ; ne constitue pas un recours contre le data center actuel.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp",
+      "evidence_cagny_cle"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_project_ta",
+    "source_id": "actor_cagny_ta",
+    "target_id": "project_cagny",
+    "type": "position / rattachement au dossier",
+    "summary": "Annulation de la préemption le 4 octobre 2024 selon La Clé publique ; jugement original non consulté. Aucune décision sur le permis du data center établie.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_cle",
+      "evidence_cagny_hyp"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_vieau",
+    "source_id": "actor_cagny_vieau",
+    "target_id": "actor_cagny_sepia",
+    "type": "Porte-parole",
+    "summary": "Fondateur et directeur général, expression du porteur.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3",
+      "evidence_cagny_7",
+      "evidence_cagny_registry"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_chazelas",
+    "source_id": "actor_cagny_chazelas",
+    "target_id": "actor_cagny_sepia",
+    "type": "Membre",
+    "summary": "Chef de projet SEPIA.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_gomez",
+    "source_id": "actor_cagny_gomez",
+    "target_id": "actor_cagny_sepia",
+    "type": "rattachement / proximité",
+    "summary": "Concepteur cité lors de la présentation.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_4"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_boniface",
+    "source_id": "actor_cagny_boniface",
+    "target_id": "actor_cagny_sepia",
+    "type": "Membre",
+    "summary": "Présidence indiquée au registre.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_registry"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_sugar",
+    "source_id": "actor_cagny_saintlouis",
+    "target_id": "actor_cagny_sudzucker",
+    "type": "rattachement / proximité",
+    "summary": "Lien capitalistique rapporté dans le corpus.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_11",
+      "evidence_cagny_12",
+      "evidence_cagny_hyp"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_sale",
+    "source_id": "actor_cagny_brownfields",
+    "target_id": "actor_cagny_sudzucker",
+    "type": "rattachement / proximité",
+    "summary": "Négociation foncière rapportée, pas cession établie.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_11",
+      "evidence_cagny_12"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_grid",
+    "source_id": "actor_cagny_sepia",
+    "target_id": "actor_cagny_rte",
+    "type": "besoins industriels / raccordement",
+    "summary": "Raccordement annoncé, non convention vérifiée.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3",
+      "evidence_cagny_grid"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_val_hyp",
+    "source_id": "actor_cagny_val",
+    "target_id": "actor_cagny_hypathie",
+    "type": "rattachement / proximité",
+    "summary": "Mission votée à l’unanimité.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_president",
+    "source_id": "actor_cagny_pesquerel",
+    "target_id": "actor_cagny_val",
+    "type": "Porte-parole",
+    "summary": "Président de la communauté de communes.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_piard",
+    "source_id": "actor_cagny_piard",
+    "target_id": "actor_cagny_val",
+    "type": "Membre",
+    "summary": "Vice-président développement et attractivité.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_mayor",
+    "source_id": "actor_cagny_lecoeur",
+    "target_id": "actor_cagny_cagny",
+    "type": "Porte-parole",
+    "summary": "Maire de Cagny.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3",
+      "evidence_cagny_6"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_porquet",
+    "source_id": "actor_cagny_porquet",
+    "target_id": "actor_cagny_frenouville",
+    "type": "Porte-parole",
+    "summary": "Maire de Frénouville.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_neg1",
+    "source_id": "actor_cagny_cagny",
+    "target_id": "actor_cagny_val",
+    "type": "rattachement / proximité",
+    "summary": "Participation à la négociation communautaire et à l’invitation.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib",
+      "evidence_cagny_agenda"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_neg2",
+    "source_id": "actor_cagny_frenouville",
+    "target_id": "actor_cagny_val",
+    "type": "rattachement / proximité",
+    "summary": "Participation à la négociation communautaire et à l’invitation.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib",
+      "evidence_cagny_agenda"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_neg3",
+    "source_id": "actor_cagny_val",
+    "target_id": "actor_cagny_sepia",
+    "type": "controverse / procédure",
+    "summary": "Négociation des conditions d’implantation, pas accord définitif.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_delib",
+      "evidence_cagny_hyp"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_hyp_g",
+    "source_id": "actor_cagny_gricourt",
+    "target_id": "actor_cagny_hypathie",
+    "type": "Membre",
+    "summary": "Présidente du cabinet.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_hyp_c",
+    "source_id": "actor_cagny_cordellier",
+    "target_id": "actor_cagny_hypathie",
+    "type": "rattachement / proximité",
+    "summary": "Intervenant associé pour la mission.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_hyp_l",
+    "source_id": "actor_cagny_lechartier",
+    "target_id": "actor_cagny_hypathie",
+    "type": "rattachement / proximité",
+    "summary": "Intervenant associé pour la mission.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_hyp_team"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_dimosia",
+    "source_id": "actor_cagny_arrivet",
+    "target_id": "actor_cagny_dimosia",
+    "type": "Membre",
+    "summary": "Animatrice rattachée à Dimosia.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_3"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_collectif_l",
+    "source_id": "actor_cagny_laisney",
+    "target_id": "actor_cagny_collectif",
+    "type": "Membre",
+    "summary": "Appartenance citée explicitement par France 3.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_9"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_petition_i",
+    "source_id": "actor_cagny_ines",
+    "target_id": "actor_cagny_petition",
+    "type": "Porte-parole",
+    "summary": "Initiatrice de la pétition.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_5",
+      "evidence_cagny_petition"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_pet_collectif",
+    "source_id": "actor_cagny_petition",
+    "target_id": "actor_cagny_collectif",
+    "type": "rattachement / proximité",
+    "summary": "La presse évoque une pétition et un collectif ; aucun mandat ou statut conjoint déduit.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_5",
+      "evidence_cagny_9"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_pet_val",
+    "source_id": "actor_cagny_petition",
+    "target_id": "actor_cagny_val",
+    "type": "controverse / procédure",
+    "summary": "Intercommunalité destinataire de la pétition.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_petition"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_pet_cagny",
+    "source_id": "actor_cagny_petition",
+    "target_id": "actor_cagny_cagny",
+    "type": "controverse / procédure",
+    "summary": "Municipalité destinataire de la pétition.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_petition"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_heat",
+    "source_id": "actor_cagny_sepia",
+    "target_id": "actor_cagny_caenlamer",
+    "type": "besoins industriels / raccordement",
+    "summary": "Valorisation thermique envisagée, non conventionnée.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_heat"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_epfn",
+    "source_id": "actor_cagny_epfn",
+    "target_id": "actor_cagny_val",
+    "type": "rattachement / proximité",
+    "summary": "Préemption pour le compte de l’intercommunalité rapportée.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_cle"
+    ],
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "relation_cagny_court",
+    "source_id": "actor_cagny_ta",
+    "target_id": "actor_cagny_epfn",
+    "type": "controverse / procédure",
+    "summary": "Annulation de préemption rapportée ; jugement original non consulté.",
+    "certainty": "medium",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_cagny_cle",
+      "evidence_cagny_hyp"
+    ],
+    "updated_at": "2026-12-14"
+  }
+]

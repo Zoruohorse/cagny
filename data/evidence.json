@@ -1,0 +1,464 @@
+[
+  {
+    "id": "evidence_cagny_2",
+    "type": "documented_summary",
+    "text": "Opposition idéologique au campus de Cagny et à l’IA, au regard des usages, de la consommation électrique et du modèle économique. Le texte comporte également une rhétorique de destruction des infrastructures ; aucune revendication des dégradations de Cagny ni affiliation du collectif local à cette publication n’est établie. Les chiffres généraux non vérifiés et les passages hors sujet ne sont pas repris.",
+    "source_id": "source_cagny_2",
+    "source_ids": [
+      "source_cagny_2"
+    ],
+    "source_status": "Republication automatique, texte militant non signé dans l’extrait",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Republication automatique, texte militant non signé dans l’extrait",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_3",
+    "type": "documented_summary",
+    "text": "Réunion du 10 décembre : au moins 230 participants ; intervention de Fabien Vieau, Adrien Chazelas, Guillaume Lecoeur, Philippe Pesquerel, Domitille Arrivet et Gilles Déterville. Projet évolutif : 240 MW électriques, 175 MW IT, 23 ha sur 33, dont 7 ha data center, 9 ha verts et 3 ha campus ; 200 emplois directs et indirects, 1 000 au chantier. Autorisations envisagées T1 2027, chantier été 2027, phase 1 fin 2028. Le corps du texte précise un remplissage initial de 8 000 m³, pertes annoncées ≤10 m³/an, renouvellement 7–10 ans : le titre « 8 000 m³/an » n’est pas assimilé à une consommation annuelle. Études acoustiques en cours.",
+    "source_id": "source_cagny_3",
+    "source_ids": [
+      "source_cagny_3"
+    ],
+    "source_status": "Texte intégral du classeur ; date corroborée par index public",
+    "published_at": "2026-12-11",
+    "accessed_at": null,
+    "location": "Texte intégral du classeur ; date corroborée par index public",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_4",
+    "type": "documented_summary",
+    "text": "Réunion du 10 décembre : inquiétudes sur bruit, chaleur, eau, santé et transparence. Marthe exprime une inquiétude, sans rejet explicite. Sami Gomez explique un refroidissement à condensation par air ; le reportage rapporte 800 m³ au démarrage puis 10 m³/an, et une promesse de 40 dB sans point de mesure précisé. Investissement annoncé 1 Md€, 7 ha de bâtiments, mise en service 2031. Vieau critique le moratoire et défend la souveraineté ; aucun résultat mesuré.",
+    "source_id": "source_cagny_4",
+    "source_ids": [
+      "source_cagny_4"
+    ],
+    "source_status": "Texte du classeur, date de réunion explicite",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Texte du classeur, date de réunion explicite",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_5",
+    "type": "documented_summary",
+    "text": "Environ 250 personnes à la réunion du 10 décembre ; craintes concernant eau, chaleur, bruit continu, immobilier. Inès, initiatrice de pétition, évoque la perte de valeur et le manque de clarté. Pesquerel défend l’accompagnement et la limitation des nuisances, rappelle la condition de légalité. Projet supérieur à 1 Md€, recettes fiscales non chiffrées, 200 emplois directs et indirects, premier bâtiment envisagé fin 2028.",
+    "source_id": "source_cagny_5",
+    "source_ids": [
+      "source_cagny_5"
+    ],
+    "source_status": "Texte du classeur, événement daté",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Texte du classeur, événement daté",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_6",
+    "type": "documented_summary",
+    "text": "Une trentaine d’inscriptions hostiles sont découvertes le 10 décembre après les dégradations de la nuit précédente. La municipalité, par son maire, condamne les faits tout en reconnaissant la légitimité du débat. Auteurs non identifiés ; aucun rattachement aux organisateurs de la pétition ou à une organisation précise.",
+    "source_id": "source_cagny_6",
+    "source_ids": [
+      "source_cagny_6"
+    ],
+    "source_status": "Texte du classeur, fait daté",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Texte du classeur, fait daté",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_7",
+    "type": "documented_summary",
+    "text": "Fabien Vieau, dont le nom est orthographié Viau dans le titre, défend un refroidissement sans prélèvement de nappe ni recours à l’eau potable pour le refroidissement, avec air et systèmes frigorifiques ; annonce que les terres agricoles resteront agricoles. L’article indique que SEPIA a acquis le site ; affirmation en tension avec le calendrier de vente annoncé dans Ouest-France.",
+    "source_id": "source_cagny_7",
+    "source_ids": [
+      "source_cagny_7"
+    ],
+    "source_status": "Entretien daté dans le classeur",
+    "published_at": "2026-12-10",
+    "accessed_at": null,
+    "location": "Entretien daté dans le classeur",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_8",
+    "type": "documented_summary",
+    "text": "Vieau annonce l’achat de 23 ha industriels fin janvier/début février 2027, plus terres agricoles préservées à Frénouville/Bellengreville (près de 80 ha au total). 120 MW en 2028 via ligne 225 kV existante puis 240 MW fin 2030/début 2031 selon phasage annoncé ; 150–200 MW de consommation attendue en fonctionnement. Valorisation chaleur bureaux, autres usages et réseau Caen-la-Mer envisagés. 200 emplois directs/indirects, 1 000 en chantier ; 1–2 Md€ hors équipements IT, financement privé annoncé, prise en charge de 30 % de la première connexion par RTE selon le résumé. Aucun contrat réseau, thermique, fiscal ou financement définitif établi.",
+    "source_id": "source_cagny_8",
+    "source_ids": [
+      "source_cagny_8"
+    ],
+    "source_status": "Résumé détaillé fourni, article intégral non relu",
+    "published_at": "2026-12-10",
+    "accessed_at": null,
+    "location": "Résumé détaillé fourni, article intégral non relu",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_9",
+    "type": "documented_summary",
+    "text": "Dominique Laisney, membre du collectif, craint les nuisances, la santé et la dévalorisation immobilière ; critique le manque d’information. Rodrigue, cité par son prénom, reconnaît des emplois possibles tout en craignant pollution et bruit. Pesquerel défend une reconversion moins nuisante que la sucrerie et évoque une consommation en eau équivalente à quinze pavillons et une alimentation via Flamanville : comparaisons non démonstratives, pas de contrat d’approvisionnement.",
+    "source_id": "source_cagny_9",
+    "source_ids": [
+      "source_cagny_9"
+    ],
+    "source_status": "Texte du classeur ; date corroborée par reprise indexée",
+    "published_at": "2026-11-20",
+    "accessed_at": null,
+    "location": "Texte du classeur ; date corroborée par reprise indexée",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_10",
+    "type": "documented_summary",
+    "text": "Projet de campus hybride sur la friche ; réactions de riverains variées, entre curiosité, craintes d’eau et espoir de bruit moindre. Identité du client final inconnue et permis non déposé à cette date selon la radio ; Google, Microsoft et Facebook sont des interrogations journalistiques, pas des candidats établis.",
+    "source_id": "source_cagny_10",
+    "source_ids": [
+      "source_cagny_10"
+    ],
+    "source_status": "Date de diffusion et publication explicite",
+    "published_at": "2026-10-22",
+    "accessed_at": null,
+    "location": "Date de diffusion et publication explicite",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_11",
+    "type": "documented_summary",
+    "text": "Publication technocritique sur la friche, fermeture 2020 et labellisation 2024. Négociations Brownfields–Südzucker rapportées, SEPIA alors citée comme porteur potentiel. Interroge la nature du campus et critique les promesses économiques ; ancien scénario d’eau et ligne électrique rapportés de seconde main, non retenus comme conception actuelle.",
+    "source_id": "source_cagny_11",
+    "source_ids": [
+      "source_cagny_11"
+    ],
+    "source_status": "Texte du classeur, date vérifiée sur page publique",
+    "published_at": "2026-09-14",
+    "accessed_at": null,
+    "location": "Texte du classeur, date vérifiée sur page publique",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_12",
+    "type": "documented_summary",
+    "text": "Projet de reconversion évoqué début 2026 ; 65 ha selon la presse, négociations Brownfields–Südzucker et SEPIA comme porteur potentiel. Contexte régional distinct des autorisations de Cagny ; ne pas assimiler 65 ha aux bâtiments, ni un consortium évoqué à une structure juridique établie.",
+    "source_id": "source_cagny_12",
+    "source_ids": [
+      "source_cagny_12"
+    ],
+    "source_status": "Texte du classeur, source indexée ; date exacte non vérifiée",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Texte du classeur, source indexée ; date exacte non vérifiée",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_delib",
+    "type": "documented_summary",
+    "text": "Bureau du 29 septembre 2026, 10 votants, vote unanime pour Hypathie : 33 000 € HT (39 600 € TTC), mandat au président. Objet : sécuriser le projet, optimiser les opportunités, minimiser les risques et maîtriser les interactions. Mission d’assistance, pas permis ni convention définitive.",
+    "source_id": "source_cagny_delib",
+    "source_ids": [
+      "source_cagny_delib"
+    ],
+    "source_status": "PDF officiel, page 1 inspectée",
+    "published_at": "2026-10-27",
+    "accessed_at": "2026-12-14",
+    "location": "PDF officiel, page 1 inspectée",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_hyp",
+    "type": "documented_summary",
+    "text": "Nom du projet Symbiose Data Park. Hypathie décrit 33 ha historiques + près de 40 ha agricoles, zones UE/N, promesse de vente de septembre, préemption 2022 annulée, soutien des services de l’État et raccordement accéléré rapportés. Les élus cherchent des garanties de long terme et du temps pour négocier ; aucune convention finale ni permis établi. Proposition de mission datée du 30 septembre, publication 27 octobre.",
+    "source_id": "source_cagny_hyp",
+    "source_ids": [
+      "source_cagny_hyp"
+    ],
+    "source_status": "Annexe officielle : pages 1–3 inspectées visuellement",
+    "published_at": "2026-10-27",
+    "accessed_at": "2026-12-14",
+    "location": "Annexe officielle : pages 1–3 inspectées visuellement",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_agenda",
+    "type": "documented_summary",
+    "text": "Invitation conjointe des élus de Cagny, Frénouville et Val ès dunes à une réunion d’information le 10 décembre avec SEPIA. Le format est informatif, pas une enquête publique réglementaire.",
+    "source_id": "source_cagny_agenda",
+    "source_ids": [
+      "source_cagny_agenda"
+    ],
+    "source_status": "Page officielle consultée",
+    "published_at": null,
+    "accessed_at": "2026-12-14",
+    "location": "Page officielle consultée",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_mairie",
+    "type": "documented_summary",
+    "text": "Annonce municipale de réunion pour le 10 décembre ; ne vaut pas avis favorable ou autorisation.",
+    "source_id": "source_cagny_mairie",
+    "source_ids": [
+      "source_cagny_mairie"
+    ],
+    "source_status": "Page officielle consultée, date de mise à jour",
+    "published_at": "2026-11-17",
+    "accessed_at": "2026-12-14",
+    "location": "Page officielle consultée, date de mise à jour",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_state",
+    "type": "documented_summary",
+    "text": "Cagny figure dans le dispositif pour l’horizon 2027–2030. Labellisation foncière de 2024, pas autorisation du centre de données.",
+    "source_id": "source_cagny_state",
+    "source_ids": [
+      "source_cagny_state"
+    ],
+    "source_status": "Jeu de données officiel indexé",
+    "published_at": null,
+    "accessed_at": "2026-12-14",
+    "location": "Jeu de données officiel indexé",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_petition",
+    "type": "documented_summary",
+    "text": "Pétition lancée le 1er octobre 2026, demande l’arrêt du projet, une réunion publique, le gel des adaptations d’urbanisme et la préservation des ressources. Le compteur consulté affiche 979 signatures ; chiffre dynamique, pas un sondage local ni preuve de représentativité.",
+    "source_id": "source_cagny_petition",
+    "source_ids": [
+      "source_cagny_petition"
+    ],
+    "source_status": "Page primaire de la pétition consultée",
+    "published_at": "2026-10-01",
+    "accessed_at": "2026-12-14",
+    "location": "Page primaire de la pétition consultée",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_cle",
+    "type": "documented_summary",
+    "text": "Relate la mission Hypathie et les antécédents fonciers. Préemption de 2022 annulée le 4 octobre 2024 selon l’article ; promesse de vente de septembre 2026. La convention éventuelle relèverait d’une phase ultérieure, pas de convention signée.",
+    "source_id": "source_cagny_cle",
+    "source_ids": [
+      "source_cagny_cle"
+    ],
+    "source_status": "Page consultée, recoupement des pièces primaires",
+    "published_at": "2026-11-29",
+    "accessed_at": "2026-12-14",
+    "location": "Page consultée, recoupement des pièces primaires",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_trognon_dec",
+    "type": "documented_summary",
+    "text": "Publication technocritique du 14 décembre relayant les dégradations et la pétition ; pas d’élément permettant d’en attribuer les auteurs. Aucun lien organique entre les différentes formes de contestation n’est établi.",
+    "source_id": "source_cagny_trognon_dec",
+    "source_ids": [
+      "source_cagny_trognon_dec"
+    ],
+    "source_status": "Index public, page non ouverte",
+    "published_at": "2026-12-14",
+    "accessed_at": "2026-12-14",
+    "location": "Index public, page non ouverte",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_registry",
+    "type": "documented_summary",
+    "text": "La notice indique Antoine Boniface comme président et Fabien Vieau comme directeur général à compter du 9 octobre 2026. La presse emploie parfois PDG ; aucune déclaration de Boniface sur Cagny identifiée.",
+    "source_id": "source_cagny_registry",
+    "source_ids": [
+      "source_cagny_registry"
+    ],
+    "source_status": "Notice RNE/BODACC indexée",
+    "published_at": null,
+    "accessed_at": "2026-12-14",
+    "location": "Notice RNE/BODACC indexée",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_power",
+    "type": "documented_summary",
+    "text": "Adrien Chazelas indique 175 MW IT et jusqu’à 240 MW électriques vers 2030 ; puissance IT et raccordement ne sont pas interchangeables. Les 175 MW désignent la capacité de calcul annoncée, pas la consommation mesurée.",
+    "source_id": "source_cagny_3",
+    "source_ids": [
+      "source_cagny_3"
+    ],
+    "source_status": "Texte intégral du classeur ; date corroborée par index public",
+    "published_at": "2026-12-11",
+    "accessed_at": null,
+    "location": "Réunion du 10 décembre",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_grid",
+    "type": "documented_summary",
+    "text": "Phasage de raccordement annoncé : 120 MW en 2028 puis 240 MW fin 2030/début 2031 ; consommation d’exploitation annoncée 150–200 MW. Aucune convention de raccordement consultée. Le taux de prise en charge de 30 % de la première connexion est rapporté par le résumé Ouest-France, non confirmé par RTE.",
+    "source_id": "source_cagny_8",
+    "source_ids": [
+      "source_cagny_8"
+    ],
+    "source_status": "Résumé détaillé fourni, article intégral non relu",
+    "published_at": "2026-12-10",
+    "accessed_at": null,
+    "location": "Résumé du 10 décembre",
+    "certainty": "medium"
+  },
+  {
+    "id": "evidence_cagny_water3",
+    "type": "documented_summary",
+    "text": "Le corps du texte rapporte un remplissage initial de 8 000 m³, une évaporation maximale de 10 m³/an et une vidange/renouvellement tous les 7 à 10 ans, avec eau potable envisagée pour le remplissage. Le titre intermédiaire parle de 8 000 m³/an : contradiction interne.",
+    "source_id": "source_cagny_3",
+    "source_ids": [
+      "source_cagny_3"
+    ],
+    "source_status": "Texte intégral du classeur ; date corroborée par index public",
+    "published_at": "2026-12-11",
+    "accessed_at": null,
+    "location": "Passage gestion de l’eau",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_water4",
+    "type": "documented_summary",
+    "text": "France 3 rapporte 800 m³ avant mise en service puis 10 m³/an ; la différence d’un facteur dix avec l’Agriculteur Normand doit être clarifiée. Il ne s’agit pas de mesures d’exploitation.",
+    "source_id": "source_cagny_4",
+    "source_ids": [
+      "source_cagny_4"
+    ],
+    "source_status": "Texte du classeur, date de réunion explicite",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Passage refroidissement",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_water7",
+    "type": "documented_summary",
+    "text": "Vieau annonce ne pas utiliser l’eau potable ni la nappe pour le refroidissement ; ne permet pas de trancher la provenance du remplissage initial, les usages sanitaires ou autres besoins.",
+    "source_id": "source_cagny_7",
+    "source_ids": [
+      "source_cagny_7"
+    ],
+    "source_status": "Entretien daté dans le classeur",
+    "published_at": "2026-12-10",
+    "accessed_at": null,
+    "location": "Entretien du 10 décembre",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_noise",
+    "type": "documented_summary",
+    "text": "Études acoustiques en cours ; hauteur maximale annoncée 25 m et trafic d’exploitation inférieur à cinq camions/jour. Ces objectifs n’intègrent pas nécessairement les travaux, tests des groupes de secours ou l’ensemble du périmètre.",
+    "source_id": "source_cagny_3",
+    "source_ids": [
+      "source_cagny_3"
+    ],
+    "source_status": "Texte intégral du classeur ; date corroborée par index public",
+    "published_at": "2026-12-11",
+    "accessed_at": null,
+    "location": "Réunion du 10 décembre",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_heat",
+    "type": "documented_summary",
+    "text": "Récupération de chaleur annoncée pour bureaux, serres et autres usages ; raccordement au réseau Caen-la-Mer envisagé. Aucun accord, quantité livrable ni calendrier de valorisation confirmé.",
+    "source_id": "source_cagny_8",
+    "source_ids": [
+      "source_cagny_8"
+    ],
+    "source_status": "Résumé détaillé fourni, article intégral non relu",
+    "published_at": "2026-12-10",
+    "accessed_at": null,
+    "location": "Résumé Ouest-France",
+    "certainty": "medium"
+  },
+  {
+    "id": "evidence_cagny_land",
+    "type": "documented_summary",
+    "text": "Hypathie rapporte une promesse de vente en septembre 2026 et une ancienne emprise de 33 ha plus près de 40 ha agricoles. Le résumé Ouest-France parle d’achat prévu début 2027 ; ICI indique déjà acquis. Pas de preuve de transfert de propriété définitif.",
+    "source_id": "source_cagny_hyp",
+    "source_ids": [
+      "source_cagny_hyp"
+    ],
+    "source_status": "Annexe officielle : pages 1–3 inspectées visuellement",
+    "published_at": "2026-10-27",
+    "accessed_at": "2026-12-14",
+    "location": "Annexe, p. 2",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_governance",
+    "type": "documented_summary",
+    "text": "La mission vise un cadrage environnemental, garanties économiques et sociales, maîtrise du programme de campus, contractualisation, vision globale du phasage et association des parties prenantes. Les élus veulent du temps avant permis et engagements.",
+    "source_id": "source_cagny_hyp",
+    "source_ids": [
+      "source_cagny_hyp"
+    ],
+    "source_status": "Annexe officielle : pages 1–3 inspectées visuellement",
+    "published_at": "2026-10-27",
+    "accessed_at": "2026-12-14",
+    "location": "Annexe, p. 2–3",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_hyp_team",
+    "type": "documented_summary",
+    "text": "Proposition présentée par Véronique Gricourt (Hypathie), avec Jérôme Cordellier (DV.CO Conseil) et Alain Lechartier (Goodwill & Associés). Philippe Piard, vice-président développement et attractivité, et Alain Porquet, maire de Frénouville, sont destinataires en copie ; pas de position individuelle attribuée.",
+    "source_id": "source_cagny_hyp",
+    "source_ids": [
+      "source_cagny_hyp"
+    ],
+    "source_status": "Annexe officielle : pages 1–3 inspectées visuellement",
+    "published_at": "2026-10-27",
+    "accessed_at": "2026-12-14",
+    "location": "Annexe, p. 1",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_jobs",
+    "type": "documented_summary",
+    "text": "Le porteur annonce 200 emplois directs et indirects à terme et 1 000 pendant le chantier ; pas 200 emplois directs garantis.",
+    "source_id": "source_cagny_3",
+    "source_ids": [
+      "source_cagny_3"
+    ],
+    "source_status": "Texte intégral du classeur ; date corroborée par index public",
+    "published_at": "2026-12-11",
+    "accessed_at": null,
+    "location": "Passage emploi",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_cagny_finance",
+    "type": "documented_summary",
+    "text": "Estimation 1 à 2 Md€ hors équipements informatiques, financement privé annoncé, fiscalité locale en calcul. La mission publique de 33 000 € HT est une dépense d’assistance de la collectivité, distincte du financement industriel.",
+    "source_id": "source_cagny_8",
+    "source_ids": [
+      "source_cagny_8"
+    ],
+    "source_status": "Résumé détaillé fourni, article intégral non relu",
+    "published_at": "2026-12-10",
+    "accessed_at": null,
+    "location": "Résumé Ouest-France",
+    "certainty": "medium"
+  },
+  {
+    "id": "evidence_cagny_calendar",
+    "type": "documented_summary",
+    "text": "Le calendrier présenté le 10 décembre vise demandes d’autorisations au T1 2027, possible chantier été 2027 et première phase fin 2028 ; il diffère de l’objectif de dépôt début décembre 2026 décrit en septembre.",
+    "source_id": "source_cagny_3",
+    "source_ids": [
+      "source_cagny_3"
+    ],
+    "source_status": "Texte intégral du classeur ; date corroborée par index public",
+    "published_at": "2026-12-11",
+    "accessed_at": null,
+    "location": "Passage calendrier",
+    "certainty": "high"
+  }
+]
